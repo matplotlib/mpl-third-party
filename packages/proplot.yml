@@ -1,8 +1,0 @@
-name: ProPlot
-repo: lukelbd/proplot
-site: https://proplot.readthedocs.io/en/latest/
-keywords: [wrapper]
-section: plotting utilities
-description: >-
-  A lightweight Matplotlib wrapper for making beautiful, publication-quality graphics.
-conda_channel: conda-forge
