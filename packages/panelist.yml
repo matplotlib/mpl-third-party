@@ -1,0 +1,6 @@
+name: panelist
+repo: costantinoai/panelist
+section: gui applications
+description: Arrange multi-panel figures with the mouse, keep the arrangement in a layout file, and publish with plain Matplotlib.
+keywords: [layout, multi-panel, GUI, publication figures]
+pypi_name: panelist
