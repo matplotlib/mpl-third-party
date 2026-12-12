@@ -1,0 +1,6 @@
+name: SpheriColor
+repo: dbvis-ukon/sphericolor
+section: colormaps and styles
+description: Colormaps for spherical geospatial data using a perceptually uniform color space.
+keywords: [colormaps, geospatial, visualization]
+pypi_name: sphericolor
