@@ -1,0 +1,7 @@
+name: mpl-solar-yield
+repo: TaroSchenker/mpl-solar-yield
+section: domain specific libraries
+description: Matplotlib visualisations for UK solar PV regional yields, roof orientation-by-tilt heatmaps, monthly generation and export curves, and home battery sizing economics.
+site: https://solargridcheck.co.uk/developers
+keywords: [solar, photovoltaics, renewable energy, battery storage, heatmap, uk]
+pypi_name: mpl-solar-yield
