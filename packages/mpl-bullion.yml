@@ -1,0 +1,7 @@
+name: mpl-bullion
+repo: TaroSchenker/mpl-bullion
+section: domain specific libraries
+description: Matplotlib visualisations for UK precious-metal hallmarks (Hallmarking Act 1973), carat purity alloys, Royal Mint bullion coins, scrap payout bands, and Zakat nisab thresholds.
+site: https://londongoldexchange.co.uk/developers
+keywords: [precious metals, gold, hallmarks, bullion, finance, uk]
+pypi_name: mpl-bullion
