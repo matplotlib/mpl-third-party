@@ -1,0 +1,9 @@
+name: Plottery
+repo: brianhempel/plottery
+section: gui applications
+description: >-
+  In-notebook GUI for editing Matplotlib plots that immediately syncs every change with
+  the code.
+site: https://plottery.org
+keywords: [GUI, jupyter, jupyterlab, interactive, code generation, LLM]
+pypi_name: plottery-ui
