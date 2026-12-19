@@ -1,0 +1,9 @@
+name: paymos-charts
+repo: Paymos-labs/paymos-charts
+section: domain specific libraries
+description: >-
+  Matplotlib visualizations for Paymos stablecoin settlements, merchant balances,
+  network distributions, and invoice status funnels.
+site: https://paymos.io/docs/server-sdks
+keywords: [payments, fintech, stablecoins, finance, charts]
+pypi_name: paymos-charts
