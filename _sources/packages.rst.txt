@@ -2256,6 +2256,32 @@ Third-party and user-contributed packages
       </tr>
       <tr>
         <td>
+          <a href="https://github.com/costantinoai/panelist">
+            <img src="_static/badges/code-gray.svg" alt="code badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://pypi.org/project/panelist">
+            <img src="_static/badges/pip-orange.svg" alt="pypi badge" class="dark-light">
+          </a>
+        </td>
+        <td>
+          <a href="https://anaconda.org/conda-forge/panelist">
+            <img src="_static/badges/conda-blue.svg" alt="conda badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://github.com/costantinoai/panelist">panelist</a>
+        </td>
+        <td>
+          Arrange multi-panel figures with the mouse, keep the arrangement in a layout file, and publish with plain Matplotlib.
+        </td>
+
+      </tr>
+      <tr>
+        <td>
           <a href="https://github.com/brianhempel/plottery">
             <img src="_static/badges/code-gray.svg" alt="code badge" class="dark-light">
           </a>
