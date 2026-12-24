@@ -1,0 +1,7 @@
+name: Tavotto
+repo: Tavotto/Tavotto
+section: gui applications
+description: Edit Matplotlib figures on a canvas and lay out multi-panel pages, without changing the script.
+site: https://www.tavotto.com
+keywords: [interactive, GUI, multi-panel, publication]
+pypi_name: tavotto
