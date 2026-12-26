@@ -1,0 +1,5 @@
+name: Cyanplot
+repo: Yuer-1218/Cyanplot
+section: gui applications
+description: Edit legends and insets interactively and export the layout as a Matplotlib script.
+keywords: [interactive editing, publication figures, reproducibility]
