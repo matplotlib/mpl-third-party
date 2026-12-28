@@ -1,0 +1,6 @@
+name: mpltablekit
+repo: saemeon/mpltablekit
+section: plot types
+description: Turn DataFrames into tables, select cells as in pandas, add layers on top.
+site: https://saemeon.github.io/mpltablekit/
+keywords: [table, tables, pandas, styling, formatting]
