@@ -1,0 +1,4 @@
+name: mpl-paired
+repo: https://github.com/poyeshsoftware/mpl-paired
+section: plotting utilities
+description: Compare paired categorical decisions with transition matrices and confidence changes.
