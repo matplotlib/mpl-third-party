@@ -1,10 +1,22 @@
 # mpl-third-party
 
-List of Matplotlib user-contributed packages.  These are served at
+A curated list of matplotlib-related packages.  These are served at
 https://matplotlib.org/mpl-third-party/.
 
-To add your package to the list, create a YAML file `your-cool-mpl-package.yml` in the `packages`
-directory. The file must have the following fields:
+## Curation
+
+The goal of this page is to provide a reliable list of Matplotlib add-ons. Additions to this
+list are evaluated on relevance, utility, popularity, maturity, documentation, maintenance state and adjacent
+criteria at the discretion of matplotlib maintainers. If your project is not accepted, consider
+instead sharing it on our [discussion showcase](https://discourse.matplotlib.org/c/showcase/7).
+
+Every maintainer is empowered to accept or reject a submission (one review merge/close) and
+any maintainer can override a rejection by later reopening and approving the PR.
+
+## Add a package
+
+Use a pull request to propse adding a package to the list: Add a YAML file
+`your-cool-mpl-package.yml` in the `packages` directory with the folloing fields:
 
 ```yml
 name: cmocean
