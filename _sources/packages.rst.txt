@@ -3352,6 +3352,32 @@ Third-party and user-contributed packages
       </tr>
       <tr>
         <td>
+          <a href="https://github.com/saemeon/mpltablekit">
+            <img src="_static/badges/code-gray.svg" alt="code badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://pypi.org/project/mpltablekit">
+            <img src="_static/badges/pip-orange.svg" alt="pypi badge" class="dark-light">
+          </a>
+        </td>
+        <td>
+          <a href="https://anaconda.org/conda-forge/mpltablekit">
+            <img src="_static/badges/conda-blue.svg" alt="conda badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://saemeon.github.io/mpltablekit">mpltablekit</a>
+        </td>
+        <td>
+          Turn DataFrames into tables, select cells as in pandas, add layers on top.
+        </td>
+
+      </tr>
+      <tr>
+        <td>
           <a href="https://github.com/yuzie007/mpltern">
             <img src="_static/badges/code-gray.svg" alt="code badge" class="dark-light">
           </a>
