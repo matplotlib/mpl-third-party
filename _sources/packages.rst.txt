@@ -2411,6 +2411,32 @@ Third-party and user-contributed packages
 
       </tr>
       <tr>
+        <td>
+          <a href="https://github.com/Tavotto/Tavotto">
+            <img src="_static/badges/code-gray.svg" alt="code badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://pypi.org/project/tavotto">
+            <img src="_static/badges/pip-orange.svg" alt="pypi badge" class="dark-light">
+          </a>
+        </td>
+        <td>
+          <a href="https://anaconda.org/conda-forge/Tavotto">
+            <img src="_static/badges/conda-blue.svg" alt="conda badge" class="dark-light">
+          </a>
+        </td>
+
+        <td>
+          <a href="https://www.tavotto.com">Tavotto</a>
+        </td>
+        <td>
+          Edit Matplotlib figures on a canvas and lay out multi-panel pages, without changing the script.
+        </td>
+
+      </tr>
+      <tr>
         <th colspan=5>
           <h3 id="interactivity">
             Interactivity
