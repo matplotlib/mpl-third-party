@@ -1,0 +1,8 @@
+name: dartwork-mpl
+repo: dartworklabs/dartwork-mpl
+section: colormaps and styles
+description: >-
+  A design system for coding agents: styles, colors, layout, and a figure checker.
+site: https://mpl.dartwork.io
+keywords: [styles, colormaps, layout, coding agents, agent skill, LLM]
+pypi_name: dartwork-mpl
